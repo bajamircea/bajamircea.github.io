@@ -199,14 +199,18 @@ public:
     return (lower_ <= value) && (value <= upper_);
   }
 };
+
+between_inclusive fn(lower, upper);
+bool is_between = fn(42);
 {% endhighlight %}
 
-the above is equivalent to a lambda
+the above is equivalent to a lambda:
 
 {% highlight c++ linenos %}
-[=lower, =upper](int value) {
+auto fn = [=lower, =upper](int value) {
   return (lower <= value) && (value <= upper);
-}
+};
+bool is_between = fn(42);
 {% endhighlight %}
 
 
