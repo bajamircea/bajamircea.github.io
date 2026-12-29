@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="svg20261207-2-box" width="100%" viewBox="0 0 800 280">
+  <style>
+    #svg20261207-2-box {
+      background-color: #ffffff;
+    }
+    .svg20261207-2-red {
+      stroke: #ff0000;
+      stroke-width: 3;
+      fill: none;
+    }
+    .svg20261207-2-wavelet {
+      stroke: #ffaaaa;
+      stroke-width: 3;
+      fill: none;
+    }
+    .svg20261207-2-mark {
+      stroke: #000000;
+      stroke-width: 1;
+      fill: none;
+    }
+    .svg20261207-2-glass_surface {
+      stroke: #6fa6b3;
+      stroke-width: 3;
+      fill: none;
+    }
+    .svg20261207-2-glass_body {
+      stroke: none;
+      fill: #b8d4e8;
+    }
+    .svg20261207-2-arrow {
+      stroke: #ff0000;
+      stroke-width: 1;
+      fill: #ff0000;
+    }
+    .svg20261207-2-t {
+      font-family: serif;
+      font-size: 16px;
+    }
+    .svg20261207-2-ti {
+      font-family: serif;
+      font-size: 16px;
+      font-style: italic;
+    }
+    .svg20261207-2-tsub {
+      font-family: serif;
+      font-size: 12px;
+    }
+  </style>
+  <defs>
+    <marker id="svg20261207-2-arrow" viewBox="0, 0, 10, 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 L 2.5 5 Z" class="svg20261207-2-arrow"/>
+    </marker>
+  </defs>
+  <path class="svg20261207-2-glass_body" d="M 10 140 h 400 v 130 h -400 z"/>
+  <path class="svg20261207-2-glass_surface" d="M 10 140 h 400"/>
+  <path class="svg20261207-2-red" d="M 10 10 L 92.52 79.24" marker-end="url(#svg20261207-2-arrow)"/>
+  <path class="svg20261207-2-red" d="M 92.52 79.24 L 164.93 140 L 239.99 270"/>
+  <path class="svg20261207-2-red" d="M 110 10 L 133.84 30" marker-end="url(#svg20261207-2-arrow)"/>
+  <path class="svg20261207-2-red" d="M 133.84 30 L 264.93 140 L 339.99 270"/>
+  <path class="svg20261207-2-mark" d="M 264.93 40 v 200"/>
+  <path class="svg20261207-2-wavelet" d="M 282.56 84.08 A 76.6 76.6 0 0 1 212.93 167.07"/>
+  <path class="svg20261207-2-wavelet" d="M 213.23 152.94 A 50.0 50.0 0 0 1 151.99 188.3"/>
+  <path class="svg20261207-2-mark" d="M 212.38 95.9 l -5.14 6.13 l -6.13 -5.14"/>
+  <path class="svg20261207-2-mark" d="M 185.93 176.37 l 6.93 -4.0 l 4.0 6.93"/>
+  <path class="svg20261207-2-mark" d="M 164.93 140 L 206.25 90.76"/>
+  <path class="svg20261207-2-mark" d="M 264.93 140 L 189.93 183.3"/>
+  <path class="svg20261207-2-mark" d="M 264.93 130 A 10 10 0 0 0 257.27 133.57"/>
+  <text class="svg20261207-2-ti" x="245" y="110">θ<tspan class="svg20261207-2-tsub" dy="8">1</tspan></text>
+  <path class="svg20261207-2-mark" d="M 264.93 150 A 10 10 0 0 0 269.93 148.66"/>
+  <path class="svg20261207-2-mark" d="M 264.93 155 A 15 15 0 0 0 272.43 152.99"/>
+  <text class="svg20261207-2-ti" x="267" y="182">θ<tspan class="svg20261207-2-tsub" dy="8">2</tspan></text>
+  <path class="svg20261207-2-mark" d="M 174.93 140 A 10 10 0 0 0 171.36 132.34"/>
+  <text class="svg20261207-2-ti" x="189" y="128">θ<tspan class="svg20261207-2-tsub" dy="8">1</tspan></text>
+  <path class="svg20261207-2-mark" d="M 254.93 140 A 10 10 0 0 0 256.27 145.0"/>
+  <path class="svg20261207-2-mark" d="M 249.93 140 A 15 15 0 0 0 251.94 147.5"/>
+  <text class="svg20261207-2-ti" x="210" y="155">θ<tspan class="svg20261207-2-tsub" dy="8">2</tspan></text>
+  <text class="svg20261207-2-ti" x="145" y="150">B<tspan class="svg20261207-2-tsub" dy="8">1</tspan></text>
+  <text class="svg20261207-2-ti" x="180" y="200">B<tspan class="svg20261207-2-tsub" dy="8">2</tspan></text>
+  <text class="svg20261207-2-ti" x="210" y="90">A<tspan class="svg20261207-2-tsub" dy="8">1</tspan></text>
+  <text class="svg20261207-2-ti" x="275" y="150">A<tspan class="svg20261207-2-tsub" dy="8">2</tspan></text>
+</svg>

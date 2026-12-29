@@ -1,0 +1,181 @@
+---
+layout: presentation
+title: Post-quantum cryptography basics
+---
+
+Mircea Baja - 17 Dec 2026
+
+# Post-quantum cryptography basics
+
+<div align="center">
+{% include assets/2022-07-01-clean-git/00-cover.svg %}
+</div>
+
+Inspired by [RFC 9958](https://www.rfc-editor.org/info/rfc9958/)
+
+also see RFCs for:
+- Guidance for migration to post-quantum cryptography
+- Post-quantum cryptography recommendations for TLS-based Applications
+
+---
+class: large-points
+
+# Agenda
+
+- What are quantum computers
+- TODO
+
+---
+
+# Classic computers
+
+- use binary states to perform computation
+- the states are mapped to bits `0` and `1`
+- these are then aggregated e.g. to bytes `01000011`
+- the states are represented classical physical phenomena such as:
+  - voltage level (transistor output)
+  - magnetic field (disk)
+  - charge (memory capacitor)
+- they are deterministic in principle (when they are not, we say the hardware
+  has a defect)
+
+---
+
+# Quantum computers
+
+- use quantum-mechanical phenomena
+- calculations are done manipulating a quantum state
+- which is eventually translated to a classic view by:
+  - observing spin of `up` `down`
+  - measuring current clockwise or anticlockwise in a superconducting circuit
+  - measuring orbital state
+- the result of the measurement is probabilistic
+
+
+- Quantum superposition ~ the state of a system consists of probabilities
+  rather than a fixed state
+- Quantum entanglement ~ two or more particles are linked such that measuring
+  the state of one, determines the state of the other
+
+
+---
+
+# Bits
+
+- `0` or `1`
+- deterministic
+
+---
+
+# Qubit
+
+- Qubit = the basic unit of information in quantum computing
+- Often written as `α x |0> + β x |1>` where `α` and `β` are complex numbers
+  representing probabilities that the eventually measured state is `0` or `1`
+- Due to additional constraints the state is equivalent to a pair of rean
+  numbers that can be used to do calculation: e.g.:
+  - observe a spin of `up` `down`
+  - measure current clockwise or anticlockwise in a superconducting circuit
+- A physical qubit is prone to noise and errors, you need additional ones to
+  get a reliable local qubit
+
+---
+
+# What can it calculate?
+
+- A quantum computational unit is somehow equivalent to a GPU: compared with a
+  CPU it can do some calculations fast, but it is inefficient for others
+- A quantum computer often describes the hybrid setup of combined classical
+  and quantum computational units
+
+---
+
+# Why does it matter?
+
+- Unfortunately quantum computers are expected to be really good at integer
+  factorization and discrete logarithms, which classical cryptography assumes
+  are hard to do, see Shor's algorithm
+- There is a lot of investment going into developing quantum computers (Google,
+  IBM, Microsoft, Amazon
+- Why? To capture a new market of computing technology and profit
+- Government organizations require transition to new crypto algorithms (e.g.
+  NIST in US)
+
+---
+
+# Meaning of "post quantum"
+
+TODO
+
+---
+
+# Post quantum algorithm building blocks
+
+- lattice based
+- hash based
+- code based
+
+---
+
+# Challanges
+
+- size of: public key, ciphertext, signature (impacts network efficiency)
+- state (mutating private info)
+- efficiency: e.g. performance, memory
+- suitability for embedded environments like bank cards, e-passports
+
+---
+
+# Factorization
+
+---
+
+# Multiply vs. factorize: trivial
+
+- Multiply: `3 x 5 = ?`
+- Factorize: `21 = ? x ?`
+
+---
+
+# Multiply vs. factorize: easy
+
+- Multiply: `5 x 31 = ?`
+- Factorize: `221 = ? x ?`
+
+---
+
+# GCD: trivial
+
+- GCD(21, 35) = ?
+
+
+- 35 - 21 = 14 => GCD(14, 21)
+- 21 - 14 = 7 => GCD(7, 14)
+- 7 divides 14 => result is 7
+
+---
+
+# GCD: easy
+
+- GCD(221, 323) = ?
+
+
+- 323 - 221 = 102 => GCD(102, 221)
+- 221 - 102 = 119 => GCD(102, 119)
+- 119 - 102 = 17 => GCD(17, 102)
+- 17 divides 102 (17 x 6) => result is 17
+
+---
+
+# TODO
+
+  <div align="center">
+{% include assets/2022-07-01-clean-git/02-branch.svg %}
+</div>
+
+- TODO
+
+---
+
+# Questions?
+

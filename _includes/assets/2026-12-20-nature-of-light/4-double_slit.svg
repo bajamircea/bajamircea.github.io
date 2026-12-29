@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="svg20261207-4-box" width="100%" viewBox="0 0 800 280">
+  <style>
+    #svg20261207-4-box {
+      background-color: #ffffff;
+    }
+    .svg20261207-4-red {
+      stroke: #ff0000;
+      stroke-width: 3;
+      fill: none;
+    }
+    .svg20261207-4-wavelet {
+      stroke: #ffaaaa;
+      stroke-width: 1.5;
+      fill: none;
+    }
+    .svg20261207-4-wall_surface {
+      stroke: #000000;
+      stroke-width: 3;
+      fill: none;
+    }
+    .svg20261207-4-wall_body {
+      stroke: none;
+      fill: #333333;
+    }
+    .svg20261207-4-arrow {
+      stroke: #ff0000;
+      stroke-width: 1;
+      fill: #ff0000;
+    }
+  </style>
+  <defs>
+    <marker id="svg20261207-4-arrow" viewBox="0, 0, 10, 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 L 2.5 5 Z" class="svg20261207-4-arrow"/>
+    </marker>
+    <linearGradient id="svg20261207-4-diffraction_grad" x1="0" y1="0.5" x2="0" y2="0" spreadMethod="reflect">
+      <stop offset="0.0%" stop-color="#ff0000"/>
+      <stop offset="26.8%" stop-color="#ff0000"/>
+      <stop offset="54.400000000000006%" stop-color="#000000"/>
+      <stop offset="63.7%" stop-color="#940000"/>
+      <stop offset="73.1%" stop-color="#b20000"/>
+      <stop offset="86.5%" stop-color="#800000"/>
+      <stop offset="100.0%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="svg20261207-4-fringe_grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0%" stop-color="#ffffff"/>
+      <stop offset="2.08%" stop-color="#c8c8c8"/>
+      <stop offset="4.17%" stop-color="#000000"/>
+      <stop offset="6.25%" stop-color="#c8c8c8"/>
+      <stop offset="8.33%" stop-color="#ffffff"/>
+      <stop offset="10.42%" stop-color="#c8c8c8"/>
+      <stop offset="12.5%" stop-color="#000000"/>
+      <stop offset="14.580000000000002%" stop-color="#c8c8c8"/>
+      <stop offset="16.669999999999998%" stop-color="#ffffff"/>
+      <stop offset="18.75%" stop-color="#c8c8c8"/>
+      <stop offset="20.830000000000002%" stop-color="#000000"/>
+      <stop offset="22.919999999999998%" stop-color="#c8c8c8"/>
+      <stop offset="25.0%" stop-color="#ffffff"/>
+      <stop offset="27.08%" stop-color="#c8c8c8"/>
+      <stop offset="29.17%" stop-color="#000000"/>
+      <stop offset="31.25%" stop-color="#c8c8c8"/>
+      <stop offset="33.33%" stop-color="#ffffff"/>
+      <stop offset="35.42%" stop-color="#c8c8c8"/>
+      <stop offset="37.5%" stop-color="#000000"/>
+      <stop offset="39.58%" stop-color="#c8c8c8"/>
+      <stop offset="41.67%" stop-color="#ffffff"/>
+      <stop offset="43.75%" stop-color="#c8c8c8"/>
+      <stop offset="45.83%" stop-color="#000000"/>
+      <stop offset="47.92%" stop-color="#c8c8c8"/>
+      <stop offset="50.0%" stop-color="#ffffff"/>
+      <stop offset="52.080000000000005%" stop-color="#c8c8c8"/>
+      <stop offset="54.169999999999995%" stop-color="#000000"/>
+      <stop offset="56.25%" stop-color="#c8c8c8"/>
+      <stop offset="58.330000000000005%" stop-color="#ffffff"/>
+      <stop offset="60.419999999999995%" stop-color="#c8c8c8"/>
+      <stop offset="62.5%" stop-color="#000000"/>
+      <stop offset="64.58%" stop-color="#c8c8c8"/>
+      <stop offset="66.67%" stop-color="#ffffff"/>
+      <stop offset="68.75%" stop-color="#c8c8c8"/>
+      <stop offset="70.83%" stop-color="#000000"/>
+      <stop offset="72.92%" stop-color="#c8c8c8"/>
+      <stop offset="75.0%" stop-color="#ffffff"/>
+      <stop offset="77.08%" stop-color="#c8c8c8"/>
+      <stop offset="79.17%" stop-color="#000000"/>
+      <stop offset="81.25%" stop-color="#c8c8c8"/>
+      <stop offset="83.33%" stop-color="#ffffff"/>
+      <stop offset="85.42%" stop-color="#c8c8c8"/>
+      <stop offset="87.5%" stop-color="#000000"/>
+      <stop offset="89.58%" stop-color="#c8c8c8"/>
+      <stop offset="91.67%" stop-color="#ffffff"/>
+      <stop offset="93.75%" stop-color="#c8c8c8"/>
+      <stop offset="95.83%" stop-color="#000000"/>
+      <stop offset="97.92%" stop-color="#c8c8c8"/>
+      <stop offset="100.0%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <path class="svg20261207-4-wall_body" d="M 160 10 v 120 h 10 v -120 z"/>
+  <path class="svg20261207-4-wall_surface" d="M 160 10 v 120 h 10 v -120"/>
+  <path class="svg20261207-4-wall_body" d="M 160 270 v -120 h 10 v 120 z"/>
+  <path class="svg20261207-4-wall_surface" d="M 160 270 v -120 h 10 v 120"/>
+  <path class="svg20261207-4-wall_body" d="M 310 10 v 100 h 10 v -100 z"/>
+  <path class="svg20261207-4-wall_surface" d="M 310 10 v 100 h 10 v -100"/>
+  <path class="svg20261207-4-wall_body" d="M 310 130 v 20 h 10 v -20 z"/>
+  <path class="svg20261207-4-wall_surface" d="M 310 130 v 20 h 10 v -20 z"/>
+  <path class="svg20261207-4-wall_body" d="M 310 270 v -100 h 10 v 100 z"/>
+  <path class="svg20261207-4-wall_surface" d="M 310 270 v -100 h 10 v 100"/>
+  <path class="svg20261207-4-wall_body" d="M 710 10 v 260 h 10 v -260 z"/>
+  <path class="svg20261207-4-wall_surface" d="M 710 10 v 260"/>
+  <path class="svg20261207-4-red" d="M 10 110 h 20" marker-end="url(#svg20261207-4-arrow)"/>
+  <path class="svg20261207-4-red" d="M 30 110 h 130"/>
+  <path class="svg20261207-4-red" d="M 10 140 h 20" marker-end="url(#svg20261207-4-arrow)"/>
+  <path class="svg20261207-4-red" d="M 30 140 h 130"/>
+  <path class="svg20261207-4-red" d="M 10 170 h 20" marker-end="url(#svg20261207-4-arrow)"/>
+  <path class="svg20261207-4-red" d="M 30 170 h 130"/>
+  <path class="svg20261207-4-wavelet" d="M 179.89 128.72 A 15 15 0 0 1 182.82 147.78"/>
+  <path class="svg20261207-4-wavelet" d="M 182.82 132.22 A 15 15 0 0 1 179.89 151.28"/>
+  <path class="svg20261207-4-wavelet" d="M 189.78 117.45 A 30 30 0 0 1 195.65 155.56"/>
+  <path class="svg20261207-4-wavelet" d="M 195.65 124.44 A 30 30 0 0 1 189.78 162.55"/>
+  <path class="svg20261207-4-wavelet" d="M 199.67 106.17 A 45 45 0 0 1 208.47 163.35"/>
+  <path class="svg20261207-4-wavelet" d="M 208.47 116.65 A 45 45 0 0 1 199.67 173.83"/>
+  <path class="svg20261207-4-wavelet" d="M 209.56 94.89 A 60 60 0 0 1 221.29 171.13"/>
+  <path class="svg20261207-4-wavelet" d="M 221.29 108.87 A 60 60 0 0 1 209.56 185.11"/>
+  <path class="svg20261207-4-wavelet" d="M 219.45 83.62 A 75 75 0 0 1 234.12 178.91"/>
+  <path class="svg20261207-4-wavelet" d="M 234.12 101.09 A 75 75 0 0 1 219.45 196.38"/>
+  <path class="svg20261207-4-wavelet" d="M 229.35 72.34 A 90 90 0 0 1 246.94 186.69"/>
+  <path class="svg20261207-4-wavelet" d="M 246.94 93.31 A 90 90 0 0 1 229.35 207.66"/>
+  <path class="svg20261207-4-wavelet" d="M 239.24 61.06 A 105 105 0 0 1 259.76 194.48"/>
+  <path class="svg20261207-4-wavelet" d="M 259.76 85.52 A 105 105 0 0 1 239.24 218.94"/>
+  <path class="svg20261207-4-wavelet" d="M 249.13 49.78 A 120 120 0 0 1 272.59 202.26"/>
+  <path class="svg20261207-4-wavelet" d="M 272.59 77.74 A 120 120 0 0 1 249.13 230.22"/>
+  <path class="svg20261207-4-wavelet" d="M 259.02 38.51 A 135 135 0 0 1 285.41 210.04"/>
+  <path class="svg20261207-4-wavelet" d="M 285.41 69.96 A 135 135 0 0 1 259.02 241.49"/>
+  <path class="svg20261207-4-red" d="M 170 140 l 130 -20" marker-end="url(#svg20261207-4-arrow)"/>
+  <path class="svg20261207-4-red" d="M 170 140 l 130 20" marker-end="url(#svg20261207-4-arrow)"/>
+  <path class="svg20261207-4-wavelet" d="M 331.49 110.36 A 15 15 0 0 1 331.49 129.64"/>
+  <path class="svg20261207-4-wavelet" d="M 331.49 150.36 A 15 15 0 0 1 331.49 169.64"/>
+  <path class="svg20261207-4-wavelet" d="M 342.98 100.72 A 30 30 0 0 1 342.98 139.28"/>
+  <path class="svg20261207-4-wavelet" d="M 342.98 140.72 A 30 30 0 0 1 342.98 179.28"/>
+  <path class="svg20261207-4-wavelet" d="M 354.47 91.07 A 45 45 0 0 1 354.47 148.93"/>
+  <path class="svg20261207-4-wavelet" d="M 354.47 131.07 A 45 45 0 0 1 354.47 188.93"/>
+  <path class="svg20261207-4-wavelet" d="M 365.96 81.43 A 60 60 0 0 1 365.96 158.57"/>
+  <path class="svg20261207-4-wavelet" d="M 365.96 121.43 A 60 60 0 0 1 365.96 198.57"/>
+  <path class="svg20261207-4-wavelet" d="M 377.45 71.79 A 75 75 0 0 1 377.45 168.21"/>
+  <path class="svg20261207-4-wavelet" d="M 377.45 111.79 A 75 75 0 0 1 377.45 208.21"/>
+  <path class="svg20261207-4-wavelet" d="M 388.94 62.15 A 90 90 0 0 1 388.94 177.85"/>
+  <path class="svg20261207-4-wavelet" d="M 388.94 102.15 A 90 90 0 0 1 388.94 217.85"/>
+  <path class="svg20261207-4-wavelet" d="M 400.43 52.51 A 105 105 0 0 1 400.43 187.49"/>
+  <path class="svg20261207-4-wavelet" d="M 400.43 92.51 A 105 105 0 0 1 400.43 227.49"/>
+  <path class="svg20261207-4-wavelet" d="M 411.93 42.87 A 120 120 0 0 1 411.93 197.13"/>
+  <path class="svg20261207-4-wavelet" d="M 411.93 82.87 A 120 120 0 0 1 411.93 237.13"/>
+  <path class="svg20261207-4-wavelet" d="M 423.42 33.22 A 135 135 0 0 1 423.42 206.78"/>
+  <path class="svg20261207-4-wavelet" d="M 423.42 73.22 A 135 135 0 0 1 423.42 246.78"/>
+  <path class="svg20261207-4-wavelet" d="M 434.91 23.58 A 150 150 0 0 1 434.91 216.42"/>
+  <path class="svg20261207-4-wavelet" d="M 434.91 63.58 A 150 150 0 0 1 434.91 256.42"/>
+  <path class="svg20261207-4-wavelet" d="M 446.4 13.94 A 165 165 0 0 1 446.4 226.06"/>
+  <path class="svg20261207-4-wavelet" d="M 446.4 53.94 A 165 165 0 0 1 446.4 266.06"/>
+  <path class="svg20261207-4-wavelet" d="M 457.89 4.3 A 180 180 0 0 1 457.89 235.7"/>
+  <path class="svg20261207-4-wavelet" d="M 457.89 44.3 A 180 180 0 0 1 457.89 275.7"/>
+  <path class="svg20261207-4-wavelet" d="M 469.38 -5.34 A 195 195 0 0 1 469.38 245.34"/>
+  <path class="svg20261207-4-wavelet" d="M 469.38 34.66 A 195 195 0 0 1 469.38 285.34"/>
+  <path class="svg20261207-4-wavelet" d="M 480.87 -14.99 A 210 210 0 0 1 480.87 254.99"/>
+  <path class="svg20261207-4-wavelet" d="M 480.87 25.01 A 210 210 0 0 1 480.87 294.99"/>
+  <path class="svg20261207-4-wavelet" d="M 492.36 -24.63 A 225 225 0 0 1 492.36 264.63"/>
+  <path class="svg20261207-4-wavelet" d="M 492.36 15.37 A 225 225 0 0 1 492.36 304.63"/>
+  <path class="svg20261207-4-wavelet" d="M 503.85 -34.27 A 240 240 0 0 1 503.85 274.27"/>
+  <path class="svg20261207-4-wavelet" d="M 503.85 5.73 A 240 240 0 0 1 503.85 314.27"/>
+  <path class="svg20261207-4-wavelet" d="M 515.34 -43.91 A 255 255 0 0 1 515.34 283.91"/>
+  <path class="svg20261207-4-wavelet" d="M 515.34 -3.91 A 255 255 0 0 1 515.34 323.91"/>
+  <path class="svg20261207-4-wavelet" d="M 526.83 -53.55 A 270 270 0 0 1 526.83 293.55"/>
+  <path class="svg20261207-4-wavelet" d="M 526.83 -13.55 A 270 270 0 0 1 526.83 333.55"/>
+  <path class="svg20261207-4-wavelet" d="M 538.32 -63.19 A 285 285 0 0 1 538.32 303.19"/>
+  <path class="svg20261207-4-wavelet" d="M 538.32 -23.19 A 285 285 0 0 1 538.32 343.19"/>
+  <path class="svg20261207-4-wavelet" d="M 549.81 -72.84 A 300 300 0 0 1 549.81 312.84"/>
+  <path class="svg20261207-4-wavelet" d="M 549.81 -32.84 A 300 300 0 0 1 549.81 352.84"/>
+  <path class="svg20261207-4-wavelet" d="M 561.3 -82.48 A 315 315 0 0 1 561.3 322.48"/>
+  <path class="svg20261207-4-wavelet" d="M 561.3 -42.48 A 315 315 0 0 1 561.3 362.48"/>
+  <path class="svg20261207-4-wavelet" d="M 572.79 -92.12 A 330 330 0 0 1 572.79 332.12"/>
+  <path class="svg20261207-4-wavelet" d="M 572.79 -52.12 A 330 330 0 0 1 572.79 372.12"/>
+  <path class="svg20261207-4-wavelet" d="M 584.29 -101.76 A 345 345 0 0 1 584.29 341.76"/>
+  <path class="svg20261207-4-wavelet" d="M 584.29 -61.76 A 345 345 0 0 1 584.29 381.76"/>
+  <path class="svg20261207-4-wavelet" d="M 595.78 -111.4 A 360 360 0 0 1 595.78 351.4"/>
+  <path class="svg20261207-4-wavelet" d="M 595.78 -71.4 A 360 360 0 0 1 595.78 391.4"/>
+  <path class="svg20261207-4-wavelet" d="M 607.27 -121.05 A 375 375 0 0 1 607.27 361.05"/>
+  <path class="svg20261207-4-wavelet" d="M 607.27 -81.05 A 375 375 0 0 1 607.27 401.05"/>
+  <g style="isolation: isolate;">
+    <path d="M 740 10 h 50 v 260 h -50 z" fill="url(#svg20261207-4-diffraction_grad)"/>
+    <path d="M 740 10 h 50 v 260 h -50 z" fill="url(#svg20261207-4-fringe_grad)" style="mix-blend-mode: multiply;"/>
+  </g>
+</svg>

@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="svg20261207-3-box" width="100%" viewBox="0 0 820 280">
+  <style>
+    #svg20261207-3-box {
+      background-color: #ffffff;
+    }
+  </style>
+  <defs>
+    <radialGradient id="svg20261207-3-airy_grad_1" cx="140" cy="140" r="183.23" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#ff0000"/>
+      <stop offset="0.115" stop-color="#b50000"/>
+      <stop offset="0.2325" stop-color="#000000"/>
+      <stop offset="0.2725" stop-color="#330000"/>
+      <stop offset="0.3125" stop-color="#3e0000"/>
+      <stop offset="0.37" stop-color="#2d0000"/>
+      <stop offset="0.4275" stop-color="#000000"/>
+      <stop offset="0.47" stop-color="#1f0000"/>
+      <stop offset="0.5125" stop-color="#250000"/>
+      <stop offset="0.565" stop-color="#1c0000"/>
+      <stop offset="0.6175" stop-color="#000000"/>
+      <stop offset="0.6625" stop-color="#160000"/>
+      <stop offset="0.7075" stop-color="#1b0000"/>
+      <stop offset="0.7575" stop-color="#150000"/>
+      <stop offset="0.81" stop-color="#000000"/>
+      <stop offset="0.855" stop-color="#110000"/>
+      <stop offset="0.9" stop-color="#150000"/>
+      <stop offset="0.95" stop-color="#100000"/>
+      <stop offset="1.0" stop-color="#000000"/>
+    </radialGradient>
+    <radialGradient id="svg20261207-3-airy_grad_2a" cx="382" cy="140" r="183.23" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#ff0000"/>
+      <stop offset="0.115" stop-color="#b50000"/>
+      <stop offset="0.2325" stop-color="#000000"/>
+      <stop offset="0.2725" stop-color="#330000"/>
+      <stop offset="0.3125" stop-color="#3e0000"/>
+      <stop offset="0.37" stop-color="#2d0000"/>
+      <stop offset="0.4275" stop-color="#000000"/>
+      <stop offset="0.47" stop-color="#1f0000"/>
+      <stop offset="0.5125" stop-color="#250000"/>
+      <stop offset="0.565" stop-color="#1c0000"/>
+      <stop offset="0.6175" stop-color="#000000"/>
+      <stop offset="0.6625" stop-color="#160000"/>
+      <stop offset="0.7075" stop-color="#1b0000"/>
+      <stop offset="0.7575" stop-color="#150000"/>
+      <stop offset="0.81" stop-color="#000000"/>
+      <stop offset="0.855" stop-color="#110000"/>
+      <stop offset="0.9" stop-color="#150000"/>
+      <stop offset="0.95" stop-color="#100000"/>
+      <stop offset="1.0" stop-color="#000000"/>
+    </radialGradient>
+    <radialGradient id="svg20261207-3-airy_grad_2b" cx="438" cy="140" r="183.23" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#ff0000"/>
+      <stop offset="0.115" stop-color="#b50000"/>
+      <stop offset="0.2325" stop-color="#000000"/>
+      <stop offset="0.2725" stop-color="#330000"/>
+      <stop offset="0.3125" stop-color="#3e0000"/>
+      <stop offset="0.37" stop-color="#2d0000"/>
+      <stop offset="0.4275" stop-color="#000000"/>
+      <stop offset="0.47" stop-color="#1f0000"/>
+      <stop offset="0.5125" stop-color="#250000"/>
+      <stop offset="0.565" stop-color="#1c0000"/>
+      <stop offset="0.6175" stop-color="#000000"/>
+      <stop offset="0.6625" stop-color="#160000"/>
+      <stop offset="0.7075" stop-color="#1b0000"/>
+      <stop offset="0.7575" stop-color="#150000"/>
+      <stop offset="0.81" stop-color="#000000"/>
+      <stop offset="0.855" stop-color="#110000"/>
+      <stop offset="0.9" stop-color="#150000"/>
+      <stop offset="0.95" stop-color="#100000"/>
+      <stop offset="1.0" stop-color="#000000"/>
+    </radialGradient>
+    <radialGradient id="svg20261207-3-airy_grad_3" cx="680" cy="140" r="183.23" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#ff0000"/>
+      <stop offset="0.115" stop-color="#ff0000"/>
+      <stop offset="0.2325" stop-color="#000000"/>
+      <stop offset="0.2725" stop-color="#570000"/>
+      <stop offset="0.3125" stop-color="#690000"/>
+      <stop offset="0.37" stop-color="#4d0000"/>
+      <stop offset="0.4275" stop-color="#000000"/>
+      <stop offset="0.47" stop-color="#350000"/>
+      <stop offset="0.5125" stop-color="#3f0000"/>
+      <stop offset="0.565" stop-color="#300000"/>
+      <stop offset="0.6175" stop-color="#000000"/>
+      <stop offset="0.6625" stop-color="#250000"/>
+      <stop offset="0.7075" stop-color="#2e0000"/>
+      <stop offset="0.7575" stop-color="#240000"/>
+      <stop offset="0.81" stop-color="#000000"/>
+      <stop offset="0.855" stop-color="#1d0000"/>
+      <stop offset="0.9" stop-color="#240000"/>
+      <stop offset="0.95" stop-color="#1b0000"/>
+      <stop offset="1.0" stop-color="#000000"/>
+    </radialGradient>
+    <linearGradient id="svg20261207-3-fringe_grad" x1="550" y1="0" x2="810" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#ffffff"/>
+      <stop offset="0.0083" stop-color="#c8c8c8"/>
+      <stop offset="0.0167" stop-color="#000000"/>
+      <stop offset="0.025" stop-color="#c8c8c8"/>
+      <stop offset="0.0333" stop-color="#ffffff"/>
+      <stop offset="0.0417" stop-color="#c8c8c8"/>
+      <stop offset="0.05" stop-color="#000000"/>
+      <stop offset="0.0583" stop-color="#c8c8c8"/>
+      <stop offset="0.0667" stop-color="#ffffff"/>
+      <stop offset="0.075" stop-color="#c8c8c8"/>
+      <stop offset="0.0833" stop-color="#000000"/>
+      <stop offset="0.0917" stop-color="#c8c8c8"/>
+      <stop offset="0.1" stop-color="#ffffff"/>
+      <stop offset="0.1083" stop-color="#c8c8c8"/>
+      <stop offset="0.1167" stop-color="#000000"/>
+      <stop offset="0.125" stop-color="#c8c8c8"/>
+      <stop offset="0.1333" stop-color="#ffffff"/>
+      <stop offset="0.1417" stop-color="#c8c8c8"/>
+      <stop offset="0.15" stop-color="#000000"/>
+      <stop offset="0.1583" stop-color="#c8c8c8"/>
+      <stop offset="0.1667" stop-color="#ffffff"/>
+      <stop offset="0.175" stop-color="#c8c8c8"/>
+      <stop offset="0.1833" stop-color="#000000"/>
+      <stop offset="0.1917" stop-color="#c8c8c8"/>
+      <stop offset="0.2" stop-color="#ffffff"/>
+      <stop offset="0.2083" stop-color="#c8c8c8"/>
+      <stop offset="0.2167" stop-color="#000000"/>
+      <stop offset="0.225" stop-color="#c8c8c8"/>
+      <stop offset="0.2333" stop-color="#ffffff"/>
+      <stop offset="0.2417" stop-color="#c8c8c8"/>
+      <stop offset="0.25" stop-color="#000000"/>
+      <stop offset="0.2583" stop-color="#c8c8c8"/>
+      <stop offset="0.2667" stop-color="#ffffff"/>
+      <stop offset="0.275" stop-color="#c8c8c8"/>
+      <stop offset="0.2833" stop-color="#000000"/>
+      <stop offset="0.2917" stop-color="#c8c8c8"/>
+      <stop offset="0.3" stop-color="#ffffff"/>
+      <stop offset="0.3083" stop-color="#c8c8c8"/>
+      <stop offset="0.3167" stop-color="#000000"/>
+      <stop offset="0.325" stop-color="#c8c8c8"/>
+      <stop offset="0.3333" stop-color="#ffffff"/>
+      <stop offset="0.3417" stop-color="#c8c8c8"/>
+      <stop offset="0.35" stop-color="#000000"/>
+      <stop offset="0.3583" stop-color="#c8c8c8"/>
+      <stop offset="0.3667" stop-color="#ffffff"/>
+      <stop offset="0.375" stop-color="#c8c8c8"/>
+      <stop offset="0.3833" stop-color="#000000"/>
+      <stop offset="0.3917" stop-color="#c8c8c8"/>
+      <stop offset="0.4" stop-color="#ffffff"/>
+      <stop offset="0.4083" stop-color="#c8c8c8"/>
+      <stop offset="0.4167" stop-color="#000000"/>
+      <stop offset="0.425" stop-color="#c8c8c8"/>
+      <stop offset="0.4333" stop-color="#ffffff"/>
+      <stop offset="0.4417" stop-color="#c8c8c8"/>
+      <stop offset="0.45" stop-color="#000000"/>
+      <stop offset="0.4583" stop-color="#c8c8c8"/>
+      <stop offset="0.4667" stop-color="#ffffff"/>
+      <stop offset="0.475" stop-color="#c8c8c8"/>
+      <stop offset="0.4833" stop-color="#000000"/>
+      <stop offset="0.4917" stop-color="#c8c8c8"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="0.5083" stop-color="#c8c8c8"/>
+      <stop offset="0.5167" stop-color="#000000"/>
+      <stop offset="0.525" stop-color="#c8c8c8"/>
+      <stop offset="0.5333" stop-color="#ffffff"/>
+      <stop offset="0.5417" stop-color="#c8c8c8"/>
+      <stop offset="0.55" stop-color="#000000"/>
+      <stop offset="0.5583" stop-color="#c8c8c8"/>
+      <stop offset="0.5667" stop-color="#ffffff"/>
+      <stop offset="0.575" stop-color="#c8c8c8"/>
+      <stop offset="0.5833" stop-color="#000000"/>
+      <stop offset="0.5917" stop-color="#c8c8c8"/>
+      <stop offset="0.6" stop-color="#ffffff"/>
+      <stop offset="0.6083" stop-color="#c8c8c8"/>
+      <stop offset="0.6167" stop-color="#000000"/>
+      <stop offset="0.625" stop-color="#c8c8c8"/>
+      <stop offset="0.6333" stop-color="#ffffff"/>
+      <stop offset="0.6417" stop-color="#c8c8c8"/>
+      <stop offset="0.65" stop-color="#000000"/>
+      <stop offset="0.6583" stop-color="#c8c8c8"/>
+      <stop offset="0.6667" stop-color="#ffffff"/>
+      <stop offset="0.675" stop-color="#c8c8c8"/>
+      <stop offset="0.6833" stop-color="#000000"/>
+      <stop offset="0.6917" stop-color="#c8c8c8"/>
+      <stop offset="0.7" stop-color="#ffffff"/>
+      <stop offset="0.7083" stop-color="#c8c8c8"/>
+      <stop offset="0.7167" stop-color="#000000"/>
+      <stop offset="0.725" stop-color="#c8c8c8"/>
+      <stop offset="0.7333" stop-color="#ffffff"/>
+      <stop offset="0.7417" stop-color="#c8c8c8"/>
+      <stop offset="0.75" stop-color="#000000"/>
+      <stop offset="0.7583" stop-color="#c8c8c8"/>
+      <stop offset="0.7667" stop-color="#ffffff"/>
+      <stop offset="0.775" stop-color="#c8c8c8"/>
+      <stop offset="0.7833" stop-color="#000000"/>
+      <stop offset="0.7917" stop-color="#c8c8c8"/>
+      <stop offset="0.8" stop-color="#ffffff"/>
+      <stop offset="0.8083" stop-color="#c8c8c8"/>
+      <stop offset="0.8167" stop-color="#000000"/>
+      <stop offset="0.825" stop-color="#c8c8c8"/>
+      <stop offset="0.8333" stop-color="#ffffff"/>
+      <stop offset="0.8417" stop-color="#c8c8c8"/>
+      <stop offset="0.85" stop-color="#000000"/>
+      <stop offset="0.8583" stop-color="#c8c8c8"/>
+      <stop offset="0.8667" stop-color="#ffffff"/>
+      <stop offset="0.875" stop-color="#c8c8c8"/>
+      <stop offset="0.8833" stop-color="#000000"/>
+      <stop offset="0.8917" stop-color="#c8c8c8"/>
+      <stop offset="0.9" stop-color="#ffffff"/>
+      <stop offset="0.9083" stop-color="#c8c8c8"/>
+      <stop offset="0.9167" stop-color="#000000"/>
+      <stop offset="0.925" stop-color="#c8c8c8"/>
+      <stop offset="0.9333" stop-color="#ffffff"/>
+      <stop offset="0.9417" stop-color="#c8c8c8"/>
+      <stop offset="0.95" stop-color="#000000"/>
+      <stop offset="0.9583" stop-color="#c8c8c8"/>
+      <stop offset="0.9667" stop-color="#ffffff"/>
+      <stop offset="0.975" stop-color="#c8c8c8"/>
+      <stop offset="0.9833" stop-color="#000000"/>
+      <stop offset="0.9917" stop-color="#c8c8c8"/>
+      <stop offset="1.0" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <path d="M 10 10 h 260 v 260 h -260 z" fill="url(#svg20261207-3-airy_grad_1)"/>
+  <g style="isolation: isolate;">
+    <path d="M 280 10 h 260 v 260 h -260 z" fill="url(#svg20261207-3-airy_grad_2a)"/>
+    <path style="mix-blend-mode: lighten;" d="M 280 10 h 260 v 260 h -260 z" fill="url(#svg20261207-3-airy_grad_2b)"/>
+  </g>
+  <g style="isolation: isolate;">
+    <path d="M 550 10 h 260 v 260 h -260 z" fill="url(#svg20261207-3-airy_grad_3)"/>
+    <path style="mix-blend-mode: multiply;" d="M 550 10 h 260 v 260 h -260 z" fill="url(#svg20261207-3-fringe_grad)"/>
+  </g>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="svg20261207-5-box" width="100%" viewBox="0 0 800 280">
+  <style>
+    #svg20261207-5-box {
+      background-color: #ffffff;
+    }
+    .svg20261207-5-red {
+      stroke: #ff0000;
+      stroke-width: 3;
+      fill: none;
+    }
+    .svg20261207-5-arrow_red {
+      stroke: #ff0000;
+      stroke-width: 1;
+      fill: #ff0000;
+    }
+    .svg20261207-5-black {
+      stroke: #000000;
+      stroke-width: 3;
+      fill: none;
+    }
+    .svg20261207-5-arrow_black {
+      stroke: #000000;
+      stroke-width: 1;
+      fill: #000000;
+    }
+    .svg20261207-5-wall_surface {
+      stroke: #000000;
+      stroke-width: 3;
+      fill: none;
+    }
+    .svg20261207-5-wall_body {
+      stroke: none;
+      fill: #333333;
+    }
+    .svg20261207-5-mark {
+      stroke: #000000;
+      stroke-width: 1;
+      fill: none;
+    }
+    .svg20261207-5-dot {
+      stroke: none;
+      fill: #000000;
+    }
+    .svg20261207-5-t {
+      font-family: serif;
+      font-size: 16px;
+      font-style: italic;
+    }
+    .svg20261207-5-tsub {
+      font-family: serif;
+      font-size: 12px;
+    }
+  </style>
+  <defs>
+    <marker id="svg20261207-5-arrow_red" viewBox="0, 0, 10, 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 L 2.5 5 Z" class="svg20261207-5-arrow_red"/>
+    </marker>
+    <marker id="svg20261207-5-arrow_black" viewBox="0, 0, 10, 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 L 2.5 5 Z" class="svg20261207-5-arrow_black"/>
+    </marker>
+  </defs>
+  <path class="svg20261207-5-wall_body" d="M 60 10 v 70 h 15 v -70 z"/>
+  <path class="svg20261207-5-wall_surface" d="M 60 10 v 70 h 15 v -70"/>
+  <path class="svg20261207-5-wall_body" d="M 60 270 v -70 h 15 v 70 z"/>
+  <path class="svg20261207-5-wall_surface" d="M 60 270 v -70 h 15 v 70"/>
+  <path class="svg20261207-5-mark" d="M 60 80.0 h 15"/>
+  <path class="svg20261207-5-mark" d="M 60 104.0 h 15"/>
+  <path class="svg20261207-5-mark" d="M 60 128.0 h 15"/>
+  <path class="svg20261207-5-mark" d="M 60 152.0 h 15"/>
+  <path class="svg20261207-5-mark" d="M 60 176.0 h 15"/>
+  <path class="svg20261207-5-mark" d="M 60 200.0 h 15"/>
+  <text class="svg20261207-5-t" x="32" y="97.0">a/N</text>
+  <path class="svg20261207-5-red" d="M 75 92.0 l 99.59 -57.5" marker-end="url(#svg20261207-5-arrow_red)"/>
+  <path class="svg20261207-5-black" d="M 179.64 23.5 l 25.0 -0.0" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-red" d="M 75 116.0 l 109.99 -63.5" marker-end="url(#svg20261207-5-arrow_red)"/>
+  <path class="svg20261207-5-black" d="M 190.73 45.83 l 23.78 -7.73" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-red" d="M 75 140.0 l 120.38 -69.5" marker-end="url(#svg20261207-5-arrow_red)"/>
+  <path class="svg20261207-5-black" d="M 203.11 67.73 l 20.23 -14.69" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-red" d="M 75 164.0 l 130.77 -75.5" marker-end="url(#svg20261207-5-arrow_red)"/>
+  <path class="svg20261207-5-black" d="M 216.59 88.83 l 14.69 -20.23" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-red" d="M 75 188.0 l 141.16 -81.5" marker-end="url(#svg20261207-5-arrow_red)"/>
+  <path class="svg20261207-5-black" d="M 230.89 108.81 l 7.73 -23.78" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-mark" d="M 75 92.0 l 41.57 72.0"/>
+  <path class="svg20261207-5-mark" d="M 82.39 104.8 L 87.59 101.8 L 90.59 107.0"/>
+  <path class="svg20261207-5-mark" d="M 75 188.0 h 65"/>
+  <path class="svg20261207-5-mark" d="M 101.0 188.0 A 26.0 26.0 0 0 0 97.52 175.0"/>
+  <text class="svg20261207-5-t" x="106.0" y="185.0">θ</text>
+  <path class="svg20261207-5-black" d="M 380.0 103.49 l 25.0 -0.0" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 408.0 103.49 l 23.78 -7.73" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 434.63 94.84 l 20.23 -14.69" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 457.28 78.38 l 14.69 -20.23" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 473.74 55.73 l 7.73 -23.78" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <circle class="svg20261207-5-dot" cx="380.0" cy="14.0" r="2.5"/>
+  <path class="svg20261207-5-mark" d="M 380.0 14.0 L 380.0 103.49"/>
+  <path class="svg20261207-5-mark" d="M 380.0 14.0 L 482.39 29.1"/>
+  <text class="svg20261207-5-t" x="364.0" y="63.22">R</text>
+  <path class="svg20261207-5-mark" d="M 380.0 38.0 A 24.0 24.0 0 0 0 404.0 14.0"/>
+  <text class="svg20261207-5-t" x="401.97" y="42.97">ϕ</text>
+  <path class="svg20261207-5-black" d="M 380.0 103.49 l 99.16 -72.04" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <text class="svg20261207-5-t" x="402.08" y="62.02">E(θ)</text>
+  <path class="svg20261207-5-black" d="M 380.0 140.0 l 25.0 0" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 408.0 140.0 l 25.0 0" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 436.0 140.0 l 25.0 0" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 464.0 140.0 l 25.0 0" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 492.0 140.0 l 25.0 0" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <text class="svg20261207-5-t" x="442.0" y="160.0">E<tspan class="svg20261207-5-tsub" dy="5">0</tspan></text>
+  <path class="svg20261207-5-black" d="M 380.0 252.0 l 25.0 -0.0" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 408.0 252.0 l 7.73 -23.78" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 416.65 225.37 l -20.23 -14.69" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 394.0 208.91 l -20.23 14.69" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <path class="svg20261207-5-black" d="M 371.35 225.37 l 7.73 23.78" marker-end="url(#svg20261207-5-arrow_black)"/>
+  <text class="svg20261207-5-t" x="440.0" y="230.0">E(θ) = 0</text>
+  <path class="svg20261207-5-mark" d="M 670.0 15.0 V 265.0"/>
+  <path class="svg20261207-5-red" d="M 671.32 15.0 L 670.81 20.0 L 670.3 25.0 L 670.01 30.0 L 670.13 35.0 L 670.73 40.0 L 671.76 45.0 L 673.02 50.0 L 674.18 55.0 L 674.87 60.0 L 674.83 65.0 L 673.96 70.0 L 672.48 75.0 L 670.9 80.0 L 670.01 85.0 L 670.78 90.0 L 674.11 95.0 L 680.68 100.0 L 690.75 105.0 L 703.99 110.0 L 719.49 115.0 L 735.81 120.0 L 751.19 125.0 L 763.81 130.0 L 772.11 135.0 L 775.0 140.0 L 772.11 145.0 L 763.81 150.0 L 751.19 155.0 L 735.81 160.0 L 719.49 165.0 L 703.99 170.0 L 690.75 175.0 L 680.68 180.0 L 674.11 185.0 L 670.78 190.0 L 670.01 195.0 L 670.9 200.0 L 672.48 205.0 L 673.96 210.0 L 674.83 215.0 L 674.87 220.0 L 674.18 225.0 L 673.02 230.0 L 671.76 235.0 L 670.73 240.0 L 670.13 245.0 L 670.01 250.0 L 670.3 255.0 L 670.81 260.0 L 671.32 265.0"/>
+  <text class="svg20261207-5-t" x="682.0" y="29.0">I(θ)</text>
+</svg>

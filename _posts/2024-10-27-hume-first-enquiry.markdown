@@ -66,8 +66,9 @@ Through various other historical accidents, such as the Ottomans' effective
 use of gun powder to topple the last remains of the Roman Empire and conquer
 Constantinople, alternative views of the world reach again the Western Europe.
 Eventually we reach the likes of Galileo Galilei that challenged systematically
-the Aristotelian view: - the observation of a supernova questions the "immutable stars"
+the Aristotelian view:
 
+- the observation of a supernova questions the "immutable stars"
 - the Moon has mountains, whose height can be measured based on the shadows
   they make, so it's more like the earth and yet does not fall
 - Jupiter has moons, rotating around it, not around the Earth

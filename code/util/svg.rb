@@ -10,20 +10,32 @@ class Svg
     @text = text
   end
 
-  def render(indent = 0)
+  def render(indent = 0, block = true)
     result = []
 
-    result.push(element_indent(indent))
+    if block
+      result.push(element_indent(indent))
+    end
     result.push("<#{@name}")
     rendered_attrs = render_attrs()
     result.push(" ") unless rendered_attrs.empty?
     result.push(rendered_attrs)
-    rendered_contents = render_contents(indent)
-    if rendered_contents.empty?
+    if @text.empty? && @nodes.empty?
       result.push("/>")
     else
       result.push(">")
-      result.push(rendered_contents)
+      block_children = block
+      if block_children
+        unless @text.empty?
+          unless @text.first.end_with?("\n") || @text.last.end_with?("\n")
+            block_children = false
+          end
+        end
+      end
+      result.push(render_contents(indent, block_children))
+      if block_children && (!@nodes.empty? || (!@text.empty? && @text.last.end_with?("\n")))
+        result.push(element_indent(indent))
+      end
       result.push("</#{@name}>")
     end
 
@@ -42,8 +54,13 @@ class Svg
     add_node(method_name, *args, &block)
   end
 
+  def respond_to_missing?(method_name, include_private = false)
+    true
+  end
+
   def add_text(text)
     @text.push(text)
+    self
   end
 
   def build(&block)
@@ -65,22 +82,23 @@ class Svg
     result.join(" ")
   end
 
-  def render_contents(indent)
+  def render_contents(indent, block_children)
     result = []
     unless @text.empty?
       result.push("\n") if @text.first.end_with?("\n")
-      result.push(@text.join("\n"))
+      lines = @text[0...-1].map { |t| t.chomp } + [@text.last]
+      result.push(lines.join("\n"))
     end
 
     unless @nodes.empty?
-      cont = [""]
-      cont.concat(@nodes.map{|item| item.render(indent + 1)})
-      cont.push("")
-      result.push(cont.join("\n"))
-    end
-
-    if !@nodes.empty? || (!@text.empty? && @text.last.end_with?("\n"))
-      result.push(element_indent(indent))
+      if block_children
+        cont = (!@text.empty? && @text.last.end_with?("\n")) ? [] : [""]
+        cont.concat(@nodes.map{|item| item.render(indent + 1)})
+        cont.push("")
+        result.push(cont.join("\n"))
+      else
+        result.push(@nodes.map{|item| item.render(0, false)}.join())
+      end
     end
 
     result.join()
