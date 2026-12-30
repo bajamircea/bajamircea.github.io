@@ -167,14 +167,14 @@ $$E(\theta) = 2R \sin(\phi/2)$$.
 
 Substitute radius you get: $$E(\theta) = E \sin(\phi/2) / (\phi/2)$$.
 
-With the shortcut that $$\beta = \phi/2$$ we get $$E(\theta) = E sin(\beta) /
+With the shortcut that $$\beta = \phi/2$$ we get $$E(\theta) = E \sin(\beta) /
 \beta$$ where $$\beta = \pi/\lambda \cdot a \cdot \sin(\theta)$$.
 
 For $$\theta = 0$$, $$E_0 = E $$. Also intensity $$I$$ is proportional to the
 square of the electric field.
 
 This gives:
-- electric amplitude: $$E(\theta) = E_0 \cdot sin(\beta) / \beta$$
+- electric amplitude: $$E(\theta) = E_0 \cdot \sin(\beta) / \beta$$
 - where: $$\beta = \pi/\lambda \cdot a \cdot \sin(\theta)$$
 - intensity: $$I(\theta) = I_0 \cdot (\sin(\beta) / \beta)^2$$.
 
@@ -298,7 +298,7 @@ degrees from the initial direction, this time with a vertical polarization.
 Light polarization is related to the quantum spin of a photon. The photon is a
 spin-1 particle that can only have a $$+1\hbar$$ or $$-1\hbar$$ spin.
 
-Concretely, you would describe the state as a photon in a quantum computer as
+Concretely, you would describe the state of a photon in a quantum computer as
 $$|\psi\rangle = \alpha |H\rangle + \beta |V\rangle$$.
 
 $$|H\rangle$$ and $$|V\rangle$$ link to qubits $$|0\rangle$$ and $$|1\rangle$$
